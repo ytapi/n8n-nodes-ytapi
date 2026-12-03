@@ -36,7 +36,9 @@
 		"prepublishOnly": "n8n-node prerelease"
 	},
 	"files": [
-		"dist"
+		"dist",
+		"!dist/tsconfig.tsbuildinfo",
+		"!dist/**/*.js.map"
 	],
 	"publishConfig": {
 		"access": "public"
