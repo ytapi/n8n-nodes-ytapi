@@ -1,0 +1,18 @@
+{
+	"node": "@ytapi/n8n-nodes-ytapi.ytapi",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/ytapi/n8n-nodes-ytapi#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/ytapi/n8n-nodes-ytapi#readme"
+			}
+		]
+	}
+}
