@@ -1,6 +1,6 @@
 {
 	"name": "@ytapi/n8n-nodes-ytapi",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n nodes for YTAPI: YouTube transcripts, video info, comments, channels, playlists and search, plus a trigger for new videos on a channel.",
 	"license": "MIT",
 	"homepage": "https://github.com/ytapi/n8n-nodes-ytapi#readme",

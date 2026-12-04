@@ -10,7 +10,7 @@ import { NodeApiError } from 'n8n-workflow';
 
 export const BASE_URL = 'https://api.ytapi.dev';
 // Lets YTAPI tell n8n traffic apart; keep in step with package.json.
-export const USER_AGENT = 'n8n-nodes-ytapi/0.1.0';
+export const USER_AGENT = 'n8n-nodes-ytapi/0.1.1';
 
 type Context = IExecuteFunctions | IPollFunctions | ILoadOptionsFunctions;
 
